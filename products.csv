@@ -1,0 +1,601 @@
+ProductID,ProductName,Category,SubCategory,Brand,CostPrice
+2001,Product_2001,Fashion,Women Wear,Sony,1801.94
+2002,Product_2002,Electronics,Laptop,Nike,2963.57
+2003,Product_2003,Sports,Indoor,Nike,1349.37
+2004,Product_2004,Fashion,Men Wear,Sony,510.17
+2005,Product_2005,Electronics,Mobile,Samsung,766.99
+2006,Product_2006,Fashion,Women Wear,Samsung,1062.65
+2007,Product_2007,Electronics,Laptop,Boat,1440.01
+2008,Product_2008,Home,Furniture,Puma,651.21
+2009,Product_2009,Home,Decor,Boat,1887.97
+2010,Product_2010,Fashion,Kids Wear,Samsung,1160.99
+2011,Product_2011,Electronics,Laptop,Nike,227.32
+2012,Product_2012,Fashion,Kids Wear,LG,206.6
+2013,Product_2013,Electronics,Mobile,Adidas,1998.1
+2014,Product_2014,Home,Furniture,Samsung,912.86
+2015,Product_2015,Sports,Fitness,Adidas,1550.19
+2016,Product_2016,Electronics,Laptop,Boat,2606.98
+2017,Product_2017,Electronics,Mobile,Puma,1526.92
+2018,Product_2018,Sports,Indoor,Samsung,167.27
+2019,Product_2019,Home,Kitchen,Boat,1210.53
+2020,Product_2020,Fashion,Men Wear,Sony,2068.72
+2021,Product_2021,Home,Decor,LG,746.8
+2022,Product_2022,Home,Furniture,LG,2642.1
+2023,Product_2023,Electronics,TV,LG,715.47
+2024,Product_2024,Home,Kitchen,Nike,309.0
+2025,Product_2025,Sports,Indoor,Puma,1281.13
+2026,Product_2026,Fashion,Women Wear,LG,2733.72
+2027,Product_2027,Home,Kitchen,Nike,659.93
+2028,Product_2028,Fashion,Kids Wear,Puma,2594.63
+2029,Product_2029,Home,Decor,Nike,1318.69
+2030,Product_2030,Fashion,Kids Wear,Nike,986.61
+2031,Product_2031,Electronics,Mobile,Sony,2526.59
+2032,Product_2032,Fashion,Kids Wear,Samsung,2308.03
+2033,Product_2033,Sports,Outdoor,LG,1356.86
+2034,Product_2034,Home,Furniture,Puma,364.98
+2035,Product_2035,Fashion,Men Wear,LG,1836.53
+2036,Product_2036,Fashion,Kids Wear,Puma,731.19
+2037,Product_2037,Electronics,Laptop,Apple,2080.02
+2038,Product_2038,Sports,Fitness,Boat,2150.46
+2039,Product_2039,Home,Furniture,Adidas,1499.76
+2040,Product_2040,Fashion,Men Wear,Puma,717.51
+2041,Product_2041,Sports,Fitness,LG,2853.08
+2042,Product_2042,Fashion,Kids Wear,Puma,2285.44
+2043,Product_2043,Electronics,Mobile,Boat,2608.03
+2044,Product_2044,Sports,Indoor,Sony,2606.99
+2045,Product_2045,Fashion,Women Wear,Adidas,2339.83
+2046,Product_2046,Sports,Indoor,Sony,1212.74
+2047,Product_2047,Electronics,TV,Apple,1382.25
+2048,Product_2048,Electronics,Mobile,Adidas,2952.3
+2049,Product_2049,Electronics,TV,Adidas,1572.57
+2050,Product_2050,Electronics,Mobile,LG,1346.68
+2051,Product_2051,Home,Kitchen,Boat,541.14
+2052,Product_2052,Home,Decor,Samsung,2085.36
+2053,Product_2053,Fashion,Women Wear,Boat,316.8
+2054,Product_2054,Electronics,Mobile,Nike,1209.55
+2055,Product_2055,Home,Kitchen,Samsung,577.69
+2056,Product_2056,Fashion,Women Wear,Apple,787.74
+2057,Product_2057,Fashion,Kids Wear,Apple,319.01
+2058,Product_2058,Sports,Indoor,Sony,301.65
+2059,Product_2059,Sports,Indoor,Nike,1167.1
+2060,Product_2060,Sports,Fitness,Nike,2741.15
+2061,Product_2061,Fashion,Men Wear,Nike,577.66
+2062,Product_2062,Electronics,Laptop,LG,963.08
+2063,Product_2063,Sports,Outdoor,Nike,396.78
+2064,Product_2064,Fashion,Men Wear,Samsung,1886.55
+2065,Product_2065,Home,Furniture,Boat,1518.0
+2066,Product_2066,Sports,Indoor,Samsung,1843.55
+2067,Product_2067,Sports,Fitness,Puma,1787.14
+2068,Product_2068,Sports,Outdoor,Adidas,1353.53
+2069,Product_2069,Electronics,Mobile,LG,1878.31
+2070,Product_2070,Fashion,Men Wear,Nike,487.36
+2071,Product_2071,Home,Furniture,Nike,2568.8
+2072,Product_2072,Home,Kitchen,Apple,194.64
+2073,Product_2073,Sports,Fitness,Nike,2032.67
+2074,Product_2074,Fashion,Women Wear,Sony,2797.87
+2075,Product_2075,Electronics,Laptop,Sony,1137.28
+2076,Product_2076,Sports,Fitness,Adidas,2537.76
+2077,Product_2077,Electronics,Laptop,Boat,446.91
+2078,Product_2078,Home,Kitchen,Adidas,1597.71
+2079,Product_2079,Fashion,Kids Wear,Samsung,372.44
+2080,Product_2080,Electronics,Laptop,LG,1309.81
+2081,Product_2081,Home,Kitchen,Sony,2784.96
+2082,Product_2082,Sports,Indoor,Boat,1502.89
+2083,Product_2083,Fashion,Kids Wear,Puma,2140.33
+2084,Product_2084,Fashion,Men Wear,Apple,120.76
+2085,Product_2085,Electronics,TV,Puma,2408.71
+2086,Product_2086,Sports,Outdoor,Samsung,1034.69
+2087,Product_2087,Fashion,Men Wear,Puma,2085.55
+2088,Product_2088,Home,Furniture,LG,935.84
+2089,Product_2089,Home,Furniture,Apple,2073.22
+2090,Product_2090,Home,Kitchen,Samsung,2504.53
+2091,Product_2091,Fashion,Women Wear,Sony,2770.73
+2092,Product_2092,Sports,Outdoor,Samsung,1954.67
+2093,Product_2093,Sports,Fitness,Boat,2681.57
+2094,Product_2094,Home,Kitchen,Adidas,2786.98
+2095,Product_2095,Electronics,TV,LG,1716.58
+2096,Product_2096,Home,Decor,Samsung,664.37
+2097,Product_2097,Home,Kitchen,Apple,2910.36
+2098,Product_2098,Home,Furniture,Sony,2951.68
+2099,Product_2099,Fashion,Kids Wear,Adidas,602.77
+2100,Product_2100,Electronics,Laptop,Sony,2144.03
+2101,Product_2101,Home,Kitchen,Apple,1516.31
+2102,Product_2102,Fashion,Women Wear,Boat,2496.9
+2103,Product_2103,Home,Furniture,LG,566.29
+2104,Product_2104,Home,Furniture,Puma,2744.39
+2105,Product_2105,Sports,Indoor,Samsung,2407.12
+2106,Product_2106,Fashion,Men Wear,Sony,2774.73
+2107,Product_2107,Home,Kitchen,Nike,2319.97
+2108,Product_2108,Electronics,TV,Nike,655.3
+2109,Product_2109,Electronics,Laptop,Adidas,2155.35
+2110,Product_2110,Electronics,Mobile,LG,2800.4
+2111,Product_2111,Electronics,Laptop,Boat,2673.1
+2112,Product_2112,Electronics,TV,LG,116.32
+2113,Product_2113,Home,Decor,Puma,996.6
+2114,Product_2114,Fashion,Women Wear,LG,1620.21
+2115,Product_2115,Sports,Indoor,Apple,854.33
+2116,Product_2116,Fashion,Women Wear,Apple,95.01
+2117,Product_2117,Electronics,Mobile,Sony,1670.63
+2118,Product_2118,Home,Furniture,LG,1743.54
+2119,Product_2119,Fashion,Men Wear,LG,1859.13
+2120,Product_2120,Home,Decor,Boat,199.64
+2121,Product_2121,Electronics,Laptop,Samsung,362.48
+2122,Product_2122,Electronics,Mobile,Adidas,1206.15
+2123,Product_2123,Sports,Indoor,Sony,971.7
+2124,Product_2124,Fashion,Kids Wear,Apple,2922.36
+2125,Product_2125,Sports,Indoor,Nike,324.1
+2126,Product_2126,Sports,Fitness,Boat,965.66
+2127,Product_2127,Sports,Outdoor,Puma,2844.97
+2128,Product_2128,Fashion,Kids Wear,LG,2742.94
+2129,Product_2129,Sports,Fitness,Sony,2376.9
+2130,Product_2130,Home,Kitchen,Boat,139.28
+2131,Product_2131,Sports,Fitness,Sony,1462.02
+2132,Product_2132,Fashion,Women Wear,Sony,1833.1
+2133,Product_2133,Fashion,Kids Wear,Apple,1246.77
+2134,Product_2134,Electronics,Laptop,Apple,2387.67
+2135,Product_2135,Sports,Outdoor,Adidas,753.8
+2136,Product_2136,Fashion,Kids Wear,Nike,2922.98
+2137,Product_2137,Sports,Fitness,Sony,664.3
+2138,Product_2138,Sports,Outdoor,Sony,1656.35
+2139,Product_2139,Fashion,Men Wear,Apple,2231.13
+2140,Product_2140,Sports,Fitness,Boat,1009.87
+2141,Product_2141,Electronics,Laptop,Nike,958.71
+2142,Product_2142,Sports,Fitness,Apple,2072.25
+2143,Product_2143,Sports,Outdoor,Boat,1952.72
+2144,Product_2144,Electronics,Mobile,Puma,2460.25
+2145,Product_2145,Electronics,Mobile,Nike,1386.27
+2146,Product_2146,Home,Kitchen,Boat,627.22
+2147,Product_2147,Home,Kitchen,LG,2759.58
+2148,Product_2148,Sports,Indoor,Sony,2971.35
+2149,Product_2149,Electronics,TV,Adidas,2550.53
+2150,Product_2150,Home,Furniture,Sony,2708.17
+2151,Product_2151,Electronics,Mobile,Sony,373.61
+2152,Product_2152,Home,Furniture,Puma,1323.56
+2153,Product_2153,Sports,Indoor,Sony,2149.73
+2154,Product_2154,Sports,Outdoor,Adidas,1658.1
+2155,Product_2155,Fashion,Women Wear,Nike,605.27
+2156,Product_2156,Sports,Outdoor,Adidas,505.09
+2157,Product_2157,Fashion,Men Wear,Samsung,261.65
+2158,Product_2158,Electronics,Mobile,Boat,1990.88
+2159,Product_2159,Fashion,Men Wear,Nike,1944.62
+2160,Product_2160,Sports,Outdoor,Adidas,1888.58
+2161,Product_2161,Sports,Indoor,Adidas,1678.55
+2162,Product_2162,Sports,Outdoor,Sony,715.94
+2163,Product_2163,Sports,Indoor,Samsung,1754.92
+2164,Product_2164,Fashion,Kids Wear,LG,1261.97
+2165,Product_2165,Home,Furniture,Samsung,1726.04
+2166,Product_2166,Home,Furniture,Boat,2887.13
+2167,Product_2167,Electronics,Mobile,LG,1421.56
+2168,Product_2168,Electronics,TV,Apple,773.43
+2169,Product_2169,Electronics,TV,LG,1858.47
+2170,Product_2170,Home,Decor,Samsung,1433.16
+2171,Product_2171,Sports,Indoor,Sony,1292.0
+2172,Product_2172,Home,Kitchen,Nike,154.21
+2173,Product_2173,Home,Decor,LG,231.18
+2174,Product_2174,Sports,Indoor,Nike,1739.94
+2175,Product_2175,Home,Decor,Samsung,896.11
+2176,Product_2176,Electronics,Mobile,Apple,2561.76
+2177,Product_2177,Home,Kitchen,Nike,1866.6
+2178,Product_2178,Home,Kitchen,Samsung,2237.22
+2179,Product_2179,Fashion,Kids Wear,Nike,1994.51
+2180,Product_2180,Home,Furniture,LG,2358.46
+2181,Product_2181,Fashion,Women Wear,Nike,2408.15
+2182,Product_2182,Electronics,Laptop,Apple,2903.67
+2183,Product_2183,Fashion,Women Wear,Adidas,2322.58
+2184,Product_2184,Fashion,Kids Wear,Boat,2191.7
+2185,Product_2185,Fashion,Men Wear,Sony,210.26
+2186,Product_2186,Home,Furniture,Samsung,544.42
+2187,Product_2187,Sports,Outdoor,LG,1454.99
+2188,Product_2188,Fashion,Women Wear,Adidas,1450.04
+2189,Product_2189,Fashion,Kids Wear,Adidas,85.0
+2190,Product_2190,Sports,Outdoor,Sony,2887.2
+2191,Product_2191,Electronics,Mobile,Sony,2870.74
+2192,Product_2192,Sports,Indoor,LG,1038.15
+2193,Product_2193,Home,Furniture,LG,1980.31
+2194,Product_2194,Sports,Outdoor,Puma,2216.22
+2195,Product_2195,Fashion,Kids Wear,Sony,2049.27
+2196,Product_2196,Fashion,Women Wear,Samsung,2034.77
+2197,Product_2197,Electronics,Mobile,Adidas,338.21
+2198,Product_2198,Electronics,TV,Boat,1086.97
+2199,Product_2199,Home,Kitchen,Puma,150.42
+2200,Product_2200,Electronics,Mobile,Puma,2853.94
+2201,Product_2201,Electronics,TV,Apple,304.84
+2202,Product_2202,Fashion,Women Wear,Nike,2693.2
+2203,Product_2203,Fashion,Women Wear,LG,1427.52
+2204,Product_2204,Electronics,TV,Boat,2771.95
+2205,Product_2205,Home,Kitchen,Sony,809.14
+2206,Product_2206,Electronics,Laptop,Samsung,1179.26
+2207,Product_2207,Home,Furniture,LG,2869.04
+2208,Product_2208,Home,Furniture,Boat,254.73
+2209,Product_2209,Fashion,Kids Wear,Adidas,576.4
+2210,Product_2210,Sports,Fitness,Nike,1644.86
+2211,Product_2211,Sports,Fitness,Apple,2742.2
+2212,Product_2212,Home,Furniture,Samsung,265.11
+2213,Product_2213,Home,Kitchen,Samsung,2694.71
+2214,Product_2214,Fashion,Kids Wear,Samsung,2802.04
+2215,Product_2215,Sports,Outdoor,Nike,2115.16
+2216,Product_2216,Sports,Indoor,Samsung,1570.38
+2217,Product_2217,Sports,Outdoor,Adidas,1241.54
+2218,Product_2218,Electronics,TV,Puma,59.76
+2219,Product_2219,Sports,Fitness,Sony,1033.65
+2220,Product_2220,Home,Kitchen,Samsung,1915.2
+2221,Product_2221,Electronics,Laptop,Sony,287.35
+2222,Product_2222,Sports,Outdoor,Puma,571.02
+2223,Product_2223,Electronics,Laptop,Puma,931.67
+2224,Product_2224,Sports,Fitness,Sony,1485.19
+2225,Product_2225,Sports,Indoor,Puma,462.83
+2226,Product_2226,Fashion,Men Wear,Puma,1493.24
+2227,Product_2227,Electronics,TV,LG,1524.07
+2228,Product_2228,Sports,Fitness,Samsung,1050.89
+2229,Product_2229,Home,Decor,Samsung,1246.25
+2230,Product_2230,Fashion,Kids Wear,Boat,2823.26
+2231,Product_2231,Fashion,Kids Wear,Puma,2778.21
+2232,Product_2232,Electronics,TV,Nike,1492.24
+2233,Product_2233,Electronics,Laptop,Samsung,765.91
+2234,Product_2234,Fashion,Men Wear,Nike,1916.35
+2235,Product_2235,Home,Furniture,Boat,1853.12
+2236,Product_2236,Electronics,Mobile,Apple,1516.57
+2237,Product_2237,Fashion,Men Wear,Puma,1307.32
+2238,Product_2238,Sports,Outdoor,Apple,2928.77
+2239,Product_2239,Fashion,Women Wear,Puma,2304.47
+2240,Product_2240,Fashion,Women Wear,Apple,406.2
+2241,Product_2241,Fashion,Women Wear,Nike,2104.07
+2242,Product_2242,Fashion,Women Wear,Puma,2780.74
+2243,Product_2243,Electronics,Mobile,Apple,2383.6
+2244,Product_2244,Sports,Fitness,Samsung,2644.9
+2245,Product_2245,Electronics,Mobile,Samsung,579.27
+2246,Product_2246,Electronics,TV,LG,1277.86
+2247,Product_2247,Sports,Indoor,Nike,658.17
+2248,Product_2248,Home,Decor,Boat,1265.49
+2249,Product_2249,Fashion,Kids Wear,Samsung,1809.0
+2250,Product_2250,Sports,Indoor,Apple,1900.22
+2251,Product_2251,Home,Kitchen,Adidas,63.48
+2252,Product_2252,Fashion,Men Wear,Apple,2960.48
+2253,Product_2253,Electronics,TV,Sony,2595.06
+2254,Product_2254,Fashion,Women Wear,Puma,865.46
+2255,Product_2255,Fashion,Men Wear,Nike,2071.47
+2256,Product_2256,Sports,Outdoor,Nike,521.29
+2257,Product_2257,Electronics,Mobile,Sony,890.94
+2258,Product_2258,Sports,Outdoor,Sony,1869.62
+2259,Product_2259,Sports,Fitness,Apple,2234.23
+2260,Product_2260,Fashion,Men Wear,Samsung,1480.93
+2261,Product_2261,Electronics,Mobile,Puma,2178.14
+2262,Product_2262,Home,Kitchen,Puma,2253.91
+2263,Product_2263,Home,Furniture,Apple,1012.09
+2264,Product_2264,Electronics,Mobile,Adidas,2616.16
+2265,Product_2265,Sports,Fitness,Apple,1439.42
+2266,Product_2266,Sports,Fitness,Adidas,477.58
+2267,Product_2267,Sports,Fitness,Adidas,1151.78
+2268,Product_2268,Sports,Indoor,Puma,1914.46
+2269,Product_2269,Home,Furniture,Sony,425.27
+2270,Product_2270,Electronics,Laptop,Nike,377.77
+2271,Product_2271,Sports,Outdoor,Adidas,555.04
+2272,Product_2272,Home,Furniture,LG,1830.73
+2273,Product_2273,Fashion,Kids Wear,Puma,305.1
+2274,Product_2274,Sports,Fitness,Boat,2519.12
+2275,Product_2275,Home,Furniture,Adidas,2221.73
+2276,Product_2276,Fashion,Men Wear,Sony,1331.03
+2277,Product_2277,Fashion,Kids Wear,Nike,2745.58
+2278,Product_2278,Electronics,Laptop,Samsung,168.17
+2279,Product_2279,Sports,Indoor,Samsung,1305.81
+2280,Product_2280,Sports,Outdoor,Apple,1384.7
+2281,Product_2281,Fashion,Men Wear,Samsung,2094.82
+2282,Product_2282,Sports,Fitness,Nike,1107.3
+2283,Product_2283,Fashion,Kids Wear,Apple,96.99
+2284,Product_2284,Home,Furniture,Boat,2580.87
+2285,Product_2285,Electronics,Laptop,Boat,2326.91
+2286,Product_2286,Sports,Fitness,Sony,1899.09
+2287,Product_2287,Electronics,TV,Apple,1185.39
+2288,Product_2288,Home,Decor,Samsung,924.94
+2289,Product_2289,Home,Decor,Puma,2373.69
+2290,Product_2290,Electronics,TV,Sony,2220.49
+2291,Product_2291,Electronics,TV,Sony,2669.53
+2292,Product_2292,Electronics,Laptop,Sony,1422.79
+2293,Product_2293,Electronics,Laptop,Sony,567.04
+2294,Product_2294,Electronics,TV,Puma,458.3
+2295,Product_2295,Home,Furniture,Apple,1964.66
+2296,Product_2296,Fashion,Kids Wear,Puma,995.37
+2297,Product_2297,Home,Decor,Adidas,867.58
+2298,Product_2298,Electronics,Laptop,Sony,1384.61
+2299,Product_2299,Electronics,Laptop,LG,1383.34
+2300,Product_2300,Home,Decor,Apple,605.64
+2301,Product_2301,Sports,Fitness,Apple,1202.51
+2302,Product_2302,Fashion,Women Wear,Apple,372.63
+2303,Product_2303,Home,Furniture,Nike,1514.17
+2304,Product_2304,Fashion,Kids Wear,Samsung,914.85
+2305,Product_2305,Fashion,Women Wear,Sony,1289.38
+2306,Product_2306,Electronics,Laptop,Puma,235.7
+2307,Product_2307,Fashion,Kids Wear,Sony,1264.49
+2308,Product_2308,Home,Decor,Sony,1484.14
+2309,Product_2309,Sports,Outdoor,LG,1723.39
+2310,Product_2310,Home,Furniture,LG,719.01
+2311,Product_2311,Home,Kitchen,Samsung,487.6
+2312,Product_2312,Home,Kitchen,Nike,1874.96
+2313,Product_2313,Fashion,Kids Wear,LG,587.73
+2314,Product_2314,Fashion,Kids Wear,Nike,525.7
+2315,Product_2315,Electronics,Mobile,Sony,1744.85
+2316,Product_2316,Sports,Outdoor,Sony,594.26
+2317,Product_2317,Electronics,TV,Sony,2935.17
+2318,Product_2318,Fashion,Women Wear,Boat,1642.61
+2319,Product_2319,Fashion,Kids Wear,LG,408.4
+2320,Product_2320,Electronics,Laptop,Boat,2317.13
+2321,Product_2321,Sports,Outdoor,Nike,62.67
+2322,Product_2322,Home,Decor,LG,1448.04
+2323,Product_2323,Home,Decor,Nike,2408.75
+2324,Product_2324,Sports,Outdoor,Apple,2208.34
+2325,Product_2325,Electronics,Mobile,Apple,958.84
+2326,Product_2326,Sports,Indoor,Puma,1365.62
+2327,Product_2327,Electronics,Laptop,Samsung,1844.05
+2328,Product_2328,Fashion,Kids Wear,Puma,2354.79
+2329,Product_2329,Home,Furniture,Samsung,296.59
+2330,Product_2330,Sports,Indoor,Apple,2928.73
+2331,Product_2331,Sports,Fitness,Boat,987.39
+2332,Product_2332,Electronics,TV,Sony,1222.8
+2333,Product_2333,Sports,Outdoor,Adidas,1149.85
+2334,Product_2334,Home,Kitchen,Sony,958.85
+2335,Product_2335,Sports,Indoor,Apple,686.3
+2336,Product_2336,Sports,Indoor,Adidas,2420.87
+2337,Product_2337,Home,Furniture,Adidas,2199.39
+2338,Product_2338,Sports,Fitness,Apple,473.74
+2339,Product_2339,Home,Kitchen,Sony,245.04
+2340,Product_2340,Sports,Fitness,Samsung,1257.91
+2341,Product_2341,Home,Kitchen,Nike,1689.65
+2342,Product_2342,Fashion,Men Wear,Nike,2505.24
+2343,Product_2343,Home,Decor,Boat,174.59
+2344,Product_2344,Home,Decor,LG,1507.6
+2345,Product_2345,Sports,Fitness,Samsung,2384.1
+2346,Product_2346,Fashion,Women Wear,LG,2870.28
+2347,Product_2347,Sports,Fitness,LG,1280.61
+2348,Product_2348,Sports,Indoor,Puma,133.91
+2349,Product_2349,Home,Kitchen,Apple,1816.73
+2350,Product_2350,Home,Decor,Boat,1718.45
+2351,Product_2351,Home,Decor,Boat,2924.06
+2352,Product_2352,Electronics,Laptop,Samsung,2543.58
+2353,Product_2353,Fashion,Kids Wear,Samsung,481.1
+2354,Product_2354,Sports,Indoor,Nike,1104.29
+2355,Product_2355,Electronics,Laptop,Sony,1287.57
+2356,Product_2356,Home,Furniture,LG,910.41
+2357,Product_2357,Electronics,TV,Puma,2311.01
+2358,Product_2358,Fashion,Men Wear,Nike,1653.95
+2359,Product_2359,Home,Decor,LG,850.8
+2360,Product_2360,Home,Furniture,Sony,2478.78
+2361,Product_2361,Electronics,Mobile,LG,1150.39
+2362,Product_2362,Sports,Outdoor,Sony,2766.68
+2363,Product_2363,Fashion,Men Wear,Puma,505.94
+2364,Product_2364,Fashion,Men Wear,Apple,1281.17
+2365,Product_2365,Electronics,Mobile,Nike,2774.06
+2366,Product_2366,Sports,Outdoor,LG,2088.6
+2367,Product_2367,Fashion,Women Wear,Sony,558.01
+2368,Product_2368,Home,Furniture,Apple,705.96
+2369,Product_2369,Fashion,Kids Wear,Puma,956.91
+2370,Product_2370,Fashion,Men Wear,Apple,1303.17
+2371,Product_2371,Electronics,Mobile,Samsung,2335.34
+2372,Product_2372,Sports,Fitness,Puma,368.06
+2373,Product_2373,Electronics,Laptop,Apple,2730.16
+2374,Product_2374,Electronics,Mobile,LG,2019.38
+2375,Product_2375,Electronics,Mobile,Puma,1783.43
+2376,Product_2376,Fashion,Men Wear,Sony,136.31
+2377,Product_2377,Fashion,Kids Wear,LG,2848.94
+2378,Product_2378,Home,Kitchen,Nike,2572.66
+2379,Product_2379,Fashion,Kids Wear,Apple,342.36
+2380,Product_2380,Electronics,TV,Puma,2161.64
+2381,Product_2381,Home,Furniture,Samsung,2922.06
+2382,Product_2382,Electronics,Mobile,Boat,1131.07
+2383,Product_2383,Fashion,Women Wear,Apple,583.5
+2384,Product_2384,Home,Kitchen,Adidas,682.11
+2385,Product_2385,Fashion,Women Wear,Apple,2296.16
+2386,Product_2386,Home,Furniture,Boat,375.43
+2387,Product_2387,Fashion,Women Wear,Sony,2128.96
+2388,Product_2388,Electronics,Mobile,Sony,1506.45
+2389,Product_2389,Sports,Outdoor,Boat,1821.15
+2390,Product_2390,Home,Decor,Boat,716.33
+2391,Product_2391,Sports,Outdoor,Adidas,606.92
+2392,Product_2392,Electronics,Laptop,Sony,578.93
+2393,Product_2393,Sports,Indoor,Apple,1219.29
+2394,Product_2394,Electronics,Mobile,Nike,1214.69
+2395,Product_2395,Electronics,TV,Nike,240.9
+2396,Product_2396,Fashion,Women Wear,Puma,1805.13
+2397,Product_2397,Sports,Fitness,Puma,2522.42
+2398,Product_2398,Sports,Outdoor,LG,2281.09
+2399,Product_2399,Sports,Outdoor,Boat,2016.7
+2400,Product_2400,Sports,Outdoor,LG,484.75
+2401,Product_2401,Sports,Fitness,Apple,789.54
+2402,Product_2402,Sports,Fitness,Nike,137.68
+2403,Product_2403,Electronics,Mobile,Boat,2050.42
+2404,Product_2404,Fashion,Women Wear,Sony,500.57
+2405,Product_2405,Electronics,Mobile,Boat,2388.56
+2406,Product_2406,Fashion,Women Wear,Boat,1496.24
+2407,Product_2407,Home,Decor,Sony,2437.97
+2408,Product_2408,Electronics,Mobile,Adidas,2646.37
+2409,Product_2409,Electronics,Laptop,Boat,977.95
+2410,Product_2410,Sports,Outdoor,Boat,156.14
+2411,Product_2411,Fashion,Kids Wear,LG,2659.87
+2412,Product_2412,Fashion,Women Wear,Adidas,446.74
+2413,Product_2413,Sports,Outdoor,Apple,1728.12
+2414,Product_2414,Sports,Indoor,Boat,1453.94
+2415,Product_2415,Fashion,Kids Wear,Samsung,1204.59
+2416,Product_2416,Sports,Indoor,Adidas,1869.97
+2417,Product_2417,Home,Kitchen,Sony,231.2
+2418,Product_2418,Electronics,Mobile,Sony,1079.19
+2419,Product_2419,Electronics,TV,Sony,1172.69
+2420,Product_2420,Sports,Outdoor,Sony,1265.19
+2421,Product_2421,Electronics,TV,Puma,780.46
+2422,Product_2422,Home,Decor,Apple,2735.65
+2423,Product_2423,Electronics,Laptop,Apple,1045.9
+2424,Product_2424,Electronics,TV,Sony,160.26
+2425,Product_2425,Sports,Indoor,Adidas,836.53
+2426,Product_2426,Sports,Indoor,Samsung,2958.01
+2427,Product_2427,Sports,Indoor,Adidas,1001.14
+2428,Product_2428,Electronics,Laptop,Apple,2088.05
+2429,Product_2429,Fashion,Women Wear,Boat,1533.17
+2430,Product_2430,Home,Furniture,LG,1121.84
+2431,Product_2431,Sports,Fitness,Boat,1924.56
+2432,Product_2432,Electronics,TV,Puma,897.7
+2433,Product_2433,Electronics,Laptop,Adidas,2423.58
+2434,Product_2434,Electronics,TV,Apple,1796.0
+2435,Product_2435,Home,Furniture,Boat,1309.96
+2436,Product_2436,Home,Furniture,LG,1538.69
+2437,Product_2437,Home,Kitchen,Sony,640.23
+2438,Product_2438,Sports,Outdoor,Boat,2031.1
+2439,Product_2439,Fashion,Men Wear,Nike,1751.69
+2440,Product_2440,Fashion,Kids Wear,Boat,840.41
+2441,Product_2441,Sports,Indoor,Samsung,1590.7
+2442,Product_2442,Home,Kitchen,Nike,759.1
+2443,Product_2443,Home,Kitchen,Adidas,990.03
+2444,Product_2444,Electronics,TV,Puma,2545.6
+2445,Product_2445,Home,Kitchen,Nike,806.52
+2446,Product_2446,Fashion,Women Wear,Puma,385.0
+2447,Product_2447,Fashion,Men Wear,Puma,2401.28
+2448,Product_2448,Home,Kitchen,Boat,1701.48
+2449,Product_2449,Sports,Outdoor,Samsung,645.87
+2450,Product_2450,Home,Furniture,Samsung,812.27
+2451,Product_2451,Home,Decor,Nike,1950.67
+2452,Product_2452,Electronics,TV,Boat,2357.59
+2453,Product_2453,Electronics,Mobile,Sony,1824.72
+2454,Product_2454,Electronics,Laptop,Sony,2031.43
+2455,Product_2455,Electronics,Laptop,Nike,746.32
+2456,Product_2456,Electronics,TV,LG,1514.53
+2457,Product_2457,Electronics,Mobile,Apple,2330.91
+2458,Product_2458,Home,Kitchen,Adidas,2427.23
+2459,Product_2459,Fashion,Women Wear,Puma,475.62
+2460,Product_2460,Fashion,Men Wear,LG,1346.45
+2461,Product_2461,Home,Decor,Samsung,1496.56
+2462,Product_2462,Home,Decor,Apple,983.65
+2463,Product_2463,Sports,Outdoor,Puma,2891.78
+2464,Product_2464,Fashion,Women Wear,Boat,2161.23
+2465,Product_2465,Home,Furniture,Samsung,2532.35
+2466,Product_2466,Electronics,TV,Puma,796.3
+2467,Product_2467,Sports,Outdoor,Sony,2714.31
+2468,Product_2468,Electronics,TV,Puma,2580.06
+2469,Product_2469,Sports,Fitness,Adidas,2786.15
+2470,Product_2470,Home,Kitchen,Apple,2812.15
+2471,Product_2471,Fashion,Women Wear,Puma,2585.28
+2472,Product_2472,Fashion,Women Wear,Sony,2644.43
+2473,Product_2473,Sports,Fitness,LG,2606.01
+2474,Product_2474,Sports,Outdoor,Adidas,2783.17
+2475,Product_2475,Home,Decor,Adidas,2636.45
+2476,Product_2476,Electronics,Mobile,LG,1543.69
+2477,Product_2477,Home,Kitchen,Sony,1387.12
+2478,Product_2478,Electronics,Mobile,Nike,1908.96
+2479,Product_2479,Fashion,Men Wear,Adidas,640.22
+2480,Product_2480,Home,Kitchen,Apple,376.94
+2481,Product_2481,Fashion,Kids Wear,Nike,2548.53
+2482,Product_2482,Sports,Outdoor,Boat,1461.18
+2483,Product_2483,Fashion,Women Wear,Nike,2078.03
+2484,Product_2484,Home,Kitchen,Puma,298.98
+2485,Product_2485,Home,Furniture,Adidas,2635.35
+2486,Product_2486,Fashion,Men Wear,Samsung,2773.18
+2487,Product_2487,Fashion,Men Wear,Boat,634.89
+2488,Product_2488,Fashion,Men Wear,Adidas,1873.11
+2489,Product_2489,Home,Furniture,Apple,2876.2
+2490,Product_2490,Fashion,Kids Wear,Apple,91.64
+2491,Product_2491,Sports,Outdoor,Boat,399.61
+2492,Product_2492,Fashion,Men Wear,LG,899.49
+2493,Product_2493,Sports,Outdoor,Nike,1322.36
+2494,Product_2494,Fashion,Kids Wear,Puma,2985.86
+2495,Product_2495,Home,Decor,Puma,1284.08
+2496,Product_2496,Sports,Fitness,Samsung,906.07
+2497,Product_2497,Home,Furniture,Boat,2726.62
+2498,Product_2498,Home,Decor,Boat,302.93
+2499,Product_2499,Sports,Fitness,Sony,2924.48
+2500,Product_2500,Sports,Indoor,Puma,2154.34
+2501,Product_2501,Sports,Indoor,LG,265.51
+2502,Product_2502,Electronics,Mobile,Sony,2796.64
+2503,Product_2503,Sports,Outdoor,Samsung,65.81
+2504,Product_2504,Sports,Outdoor,Adidas,2030.22
+2505,Product_2505,Fashion,Kids Wear,Samsung,1762.44
+2506,Product_2506,Home,Furniture,Boat,2794.46
+2507,Product_2507,Sports,Fitness,Apple,986.09
+2508,Product_2508,Sports,Fitness,LG,394.68
+2509,Product_2509,Electronics,Mobile,Boat,2621.45
+2510,Product_2510,Home,Decor,Sony,2782.4
+2511,Product_2511,Home,Kitchen,LG,1575.07
+2512,Product_2512,Sports,Fitness,Sony,2223.76
+2513,Product_2513,Sports,Fitness,Boat,207.01
+2514,Product_2514,Fashion,Men Wear,Puma,590.27
+2515,Product_2515,Sports,Outdoor,Nike,2132.59
+2516,Product_2516,Sports,Fitness,Boat,170.34
+2517,Product_2517,Home,Decor,Boat,1400.39
+2518,Product_2518,Electronics,TV,Nike,414.78
+2519,Product_2519,Electronics,Mobile,LG,582.93
+2520,Product_2520,Fashion,Kids Wear,LG,1711.58
+2521,Product_2521,Fashion,Kids Wear,Samsung,1601.75
+2522,Product_2522,Fashion,Women Wear,Apple,776.16
+2523,Product_2523,Sports,Indoor,Apple,2667.73
+2524,Product_2524,Electronics,Laptop,Apple,1212.8
+2525,Product_2525,Electronics,Laptop,Nike,135.18
+2526,Product_2526,Sports,Indoor,Boat,1389.46
+2527,Product_2527,Home,Decor,Samsung,1021.81
+2528,Product_2528,Electronics,TV,Boat,1008.5
+2529,Product_2529,Fashion,Men Wear,Samsung,2414.6
+2530,Product_2530,Home,Kitchen,Samsung,2244.21
+2531,Product_2531,Sports,Fitness,Adidas,802.73
+2532,Product_2532,Fashion,Women Wear,Apple,110.51
+2533,Product_2533,Fashion,Men Wear,Adidas,2349.5
+2534,Product_2534,Home,Decor,Nike,405.78
+2535,Product_2535,Sports,Outdoor,LG,2716.02
+2536,Product_2536,Fashion,Women Wear,Apple,2504.56
+2537,Product_2537,Fashion,Women Wear,Boat,2661.97
+2538,Product_2538,Sports,Outdoor,Adidas,316.16
+2539,Product_2539,Sports,Outdoor,Nike,1330.61
+2540,Product_2540,Sports,Fitness,Samsung,1564.36
+2541,Product_2541,Sports,Indoor,Puma,1960.45
+2542,Product_2542,Fashion,Women Wear,Apple,907.57
+2543,Product_2543,Sports,Fitness,Boat,936.16
+2544,Product_2544,Fashion,Kids Wear,LG,2532.54
+2545,Product_2545,Sports,Outdoor,Samsung,1675.43
+2546,Product_2546,Electronics,TV,Apple,1556.42
+2547,Product_2547,Sports,Fitness,Boat,1999.52
+2548,Product_2548,Home,Kitchen,LG,1777.43
+2549,Product_2549,Electronics,Mobile,Boat,579.68
+2550,Product_2550,Fashion,Women Wear,Samsung,295.71
+2551,Product_2551,Home,Kitchen,Boat,2284.2
+2552,Product_2552,Sports,Indoor,LG,1056.94
+2553,Product_2553,Fashion,Men Wear,Nike,280.75
+2554,Product_2554,Home,Decor,Apple,1329.71
+2555,Product_2555,Electronics,Mobile,Adidas,394.2
+2556,Product_2556,Fashion,Kids Wear,Boat,1407.48
+2557,Product_2557,Sports,Indoor,Boat,943.26
+2558,Product_2558,Home,Decor,Adidas,2423.69
+2559,Product_2559,Electronics,Mobile,Nike,90.93
+2560,Product_2560,Electronics,Mobile,Puma,2584.09
+2561,Product_2561,Fashion,Women Wear,Nike,1966.73
+2562,Product_2562,Sports,Indoor,Puma,303.98
+2563,Product_2563,Sports,Fitness,Boat,1294.54
+2564,Product_2564,Electronics,Mobile,Nike,2229.4
+2565,Product_2565,Sports,Outdoor,Boat,107.9
+2566,Product_2566,Sports,Indoor,Puma,643.95
+2567,Product_2567,Sports,Fitness,Sony,73.23
+2568,Product_2568,Sports,Outdoor,Boat,2224.38
+2569,Product_2569,Home,Furniture,Boat,1229.06
+2570,Product_2570,Sports,Fitness,Samsung,1608.51
+2571,Product_2571,Sports,Indoor,Sony,1682.1
+2572,Product_2572,Home,Decor,Adidas,2672.96
+2573,Product_2573,Electronics,Laptop,Sony,1372.56
+2574,Product_2574,Sports,Fitness,Nike,899.63
+2575,Product_2575,Fashion,Women Wear,Sony,1342.43
+2576,Product_2576,Fashion,Kids Wear,Sony,2769.12
+2577,Product_2577,Sports,Fitness,LG,2182.84
+2578,Product_2578,Sports,Outdoor,Sony,2398.12
+2579,Product_2579,Fashion,Kids Wear,Puma,883.25
+2580,Product_2580,Electronics,TV,Boat,430.83
+2581,Product_2581,Fashion,Men Wear,Boat,347.67
+2582,Product_2582,Sports,Outdoor,LG,742.42
+2583,Product_2583,Electronics,Mobile,Sony,2648.67
+2584,Product_2584,Home,Decor,Nike,565.41
+2585,Product_2585,Electronics,Mobile,Sony,1320.33
+2586,Product_2586,Fashion,Men Wear,Puma,1484.78
+2587,Product_2587,Home,Kitchen,Samsung,2321.78
+2588,Product_2588,Home,Furniture,Apple,2133.89
+2589,Product_2589,Sports,Outdoor,Apple,2925.25
+2590,Product_2590,Electronics,TV,Samsung,1546.55
+2591,Product_2591,Fashion,Kids Wear,Apple,2619.06
+2592,Product_2592,Home,Furniture,LG,2139.08
+2593,Product_2593,Sports,Indoor,Apple,505.17
+2594,Product_2594,Home,Kitchen,Nike,412.8
+2595,Product_2595,Fashion,Women Wear,Adidas,2319.2
+2596,Product_2596,Electronics,Mobile,Boat,1056.89
+2597,Product_2597,Fashion,Men Wear,LG,1148.69
+2598,Product_2598,Sports,Outdoor,Puma,497.25
+2599,Product_2599,Sports,Fitness,Nike,2415.22
+2600,Product_2600,Sports,Outdoor,Boat,2857.93
